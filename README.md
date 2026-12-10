@@ -1,6 +1,7 @@
 # Analisis Ulasan Bank Jago — Klasifikasi & Clustering
 
 Aplikasi Streamlit untuk menganalisis ulasan Bank Jago secara real-time:
+
 1. **Klasifikasi Sentimen** menggunakan IndoBERT (`indobert-base-p1`)
 2. **Clustering Topik** menggunakan BERTopic
 
@@ -9,8 +10,6 @@ Aplikasi Streamlit untuk menganalisis ulasan Bank Jago secara real-time:
 ```
 streamlit_ulasan_bankjago/
 ├── app.py                          # Streamlit web app
-├── train_indobert_classifier.py    # Script training IndoBERT classifier
-├── save_bertopic_models.py         # Script simpan BERTopic dari notebook
 ├── requirements.txt                # Dependencies
 ├── README.md                       # Dokumentasi ini
 │
@@ -29,21 +28,13 @@ streamlit_ulasan_bankjago/
 ## Langkah Setup
 
 ### 1. Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Training Model IndoBERT (di Google Colab)
-```bash
-# Pastikan file ulasan_bank_jago_all.csv ada di folder yang sama
-python train_indobert_classifier.py
-```
-> **Catatan:** Disarankan jalankan di Google Colab (GPU T4) untuk mempercepat training.
+### 2. Jalankan Streamlit
 
-### 3. Simpan Model BERTopic (di Notebook Colab)
-Tambahkan code dari `save_bertopic_models.py` di akhir notebook **Tugas Akhir 5.ipynb**, lalu download hasilnya.
-
-### 4. Jalankan Streamlit
 ```bash
 streamlit run app.py
 ```
@@ -79,7 +70,9 @@ User Input (Ulasan)
 ```
 
 ## Credits
+
 Kelompok 4 — Kelas A
+
 - Rahmad Dhani (2408561064)
 - Kenneth Mighty Anggracio (2408561065)
 - I Putu Gede Oka Adyuta (2408561067)
